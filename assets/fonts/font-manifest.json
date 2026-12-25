@@ -1,0 +1,42 @@
+[
+  {
+    "source": "Source_Sans_3/SourceSans3-VariableFont_wght.ttf",
+    "source_sha256": "800f5dca8b08b34304d233fc5f97446d479e8f56c4de58fcefa7eb431b4de36c",
+    "characters": 1615,
+    "file": "source-sans-3.woff2",
+    "bytes": 168372,
+    "sha256": "db9eab2e1e6e6cc0fe19f8129e594143c6d92888375f80089f99d48fbfce58a7",
+    "previous_staged_woff2_sha256": "adbddefd4479f63e4d3c58a14c57305eacc25a8bb5cc0661948b1b16527f5757",
+    "conversion": "Rebuilt locally from exact source bytes; full cmap and variation axes verified; renamed modified font families; FontTools 4.57.0"
+  },
+  {
+    "source": "Source_Sans_3/SourceSans3-Italic-VariableFont_wght.ttf",
+    "source_sha256": "1211c2ebab00958efc21707ba8de2edca142ebe3f40be89e8c3a9c26f61c3ddf",
+    "characters": 1615,
+    "file": "source-sans-3-italic.woff2",
+    "bytes": 136168,
+    "sha256": "3112dddd010185a692605a71bc970f5ed84bc38a79f4c7016b6a8f48a44f22c9",
+    "previous_staged_woff2_sha256": "483a833a5805ffbabb31902deac0412802233c118c347765f011d39284e96cee",
+    "conversion": "Rebuilt locally from exact source bytes; full cmap and variation axes verified; renamed modified font families; FontTools 4.57.0"
+  },
+  {
+    "source": "Source_Serif_4/SourceSerif4-Italic-VariableFont_opsz,wght.ttf",
+    "source_sha256": "b9d01bde7da209e796bf2e66b112d79fdfe74e70315d4b19eca03532dab62673",
+    "characters": 918,
+    "file": "source-serif-4-italic.woff2",
+    "bytes": 343096,
+    "sha256": "fc1fa6dabb08247b1baf4ad7d256e6403f9a265cfb27e4543c667f3f86dde409",
+    "previous_staged_woff2_sha256": "0b3911d91253fc6033b1bcae0ee63bc8f4fd11529a3bb82bc927df975918031e",
+    "conversion": "Rebuilt locally from exact source bytes; full cmap and variation axes verified; renamed modified font families; FontTools 4.57.0"
+  },
+  {
+    "source": "Source_Serif_4/SourceSerif4-VariableFont_opsz,wght.ttf",
+    "source_sha256": "d9845c36f34d9e359d8485f2c107a9f38115aad60ef35d9bab12272df3748618",
+    "characters": 918,
+    "file": "source-serif-4.woff2",
+    "bytes": 423624,
+    "sha256": "b0a71afb24529f93f0282a2d01e4d1a7e5c56be037ab58efbf1a5fc258d4a431",
+    "previous_staged_woff2_sha256": "476c1902354b6762030aca2bfd6ce728b4c2a32c744417f894119e372f338d73",
+    "conversion": "Rebuilt locally from exact source bytes; full cmap and variation axes verified; renamed modified font families; FontTools 4.57.0"
+  }
+]
