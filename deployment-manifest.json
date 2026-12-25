@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "status": "staged; English webfonts rebuilt from exact uploaded sources; no Chinese webfonts",
+  "status": "published; latest-only public edition; four English webfonts; no Chinese webfonts; prior versions preserved in Git history",
   "sha256": {
     "Iraspectum_v1.2_en.pdf": "1a57b4c83b9c18c828e37011e6412e7ed6849df730d3e975c042a52ee0b9ca9f",
     "Iraspectum_v1.2_zh.pdf": "a155ae987f9a42cca1c4f167fa78eae1d74425411f302d95ed2f23d777b2b284",
